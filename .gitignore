@@ -3,3 +3,4 @@ __pycache__/
 .vs/
 DATA/app.db
 practice/
+.streamlit/secrets.toml
