@@ -1,9 +1,14 @@
-
 # Earthquake Data Analysis Dashboard
 
 A Python-based web application developed for CST1510 CW2 at Middlesex University Dubai.
 
 The application allows registered users to explore, analyse and manage earthquake data through an interactive Streamlit dashboard. It also includes an AI-powered assistant that answers questions about the dataset.
+
+## Project Links
+
+- **GitHub Repository:** https://github.com/rushdtariq6-cmyk/CST1510_CW2
+- **Live Streamlit App:** https://cst1510cw2-nxi39ufgdbwx6byvdepk8k.streamlit.app/
+
 
 ## Features
 
@@ -124,3 +129,4 @@ Cyber Security and Digital Forensics
 Year 1 – Middlesex University Dubai
 
 **Module:** CST1510 – Coursework 2
+
